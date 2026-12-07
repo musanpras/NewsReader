@@ -1,0 +1,13 @@
+# API credentials: never commit. Copy Config/Secrets.example.xcconfig instead.
+Config/Secrets.xcconfig
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+DerivedData/
+build/
+*.xcresult
+
+# macOS
+.DS_Store

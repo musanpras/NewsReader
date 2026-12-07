@@ -1,0 +1,13 @@
+// Shared build settings for every configuration.
+//
+// Change BUNDLE_ID_PREFIX if the bundle identifier is already taken
+// when signing with your personal Apple ID.
+BUNDLE_ID_PREFIX = com.iosassessment
+
+// Set your Apple Developer Team ID here (or pick it in Signing & Capabilities).
+DEVELOPMENT_TEAM =
+
+// Secrets live in a separate, git-ignored file. The `?` makes the include
+// optional so the project still builds when the file is missing; the app then
+// shows a "Missing API key" state instead of crashing.
+#include? "Secrets.xcconfig"
